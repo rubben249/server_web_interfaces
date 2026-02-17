@@ -1,0 +1,7 @@
+string json
+---
+bool success
+string message
+---
+float32 seconds_remaining
+
